@@ -1,49 +1,23 @@
-import rasm from "./assets/photo_2026-01-20_23-09-32.jpg"
-export default function Info() {
-
-let user = [
-  { name:"iskandar",
-    yosh:25,
-    manzil:"toshkent",
-    img:rasm
-  },
-  
-  { name:"iskandar",
-    yosh:25,
-    manzil:"toshkent",
-    img:rasm
-  },
-  
-  { name:"iskandar",
-    yosh:25,
-    manzil:"toshkent",
-    img:rasm
-  },
-  
-  { name:"iskandar",
-    yosh:25,
-    manzil:"toshkent",
-    img:rasm
-  },
-  
-  { name:"iskandar",
-    yosh:25,
-    manzil:"toshkent",
-    img:rasm
-  },
-  
-]
-return(
-  <div>
-    {user.map((users =>(
-      <div>
-        <img src={users.img} alt="" />
-        <p>{users.name}</p>
-        <p>{users.yosh}</p>
-        <p>{users.manzil}</p>
-      </div>
-    )))}
-  </div>
-)
-
+import { Routes,Route } from 'react-router-dom'
+import Home from './assets/pages/home'
+import About from './assets/pages/About'
+import Servise from './assets/pages/servise'
+import Praduct from './assets/pages/praduct'
+import Cantact from './assets/pages/Cantact'
+import Navbar from './components/Navbar'
+Routes
+export default function App() {
+  return (
+<div>
+  <Navbar/>
+  <Routes>
+    <Route path='/home' element={<Home/>} />
+    <Route path='/about' element={<About/>} />
+    <Route path='/praduct' element={<Praduct/>} />
+    <Route path='/servise' element={<Servise/>} />
+    <Route path='/cantact' element={<Cantact/>} />
+  </Routes>
+</div>          
+  )
 }
+
